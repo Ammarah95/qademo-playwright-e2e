@@ -1,21 +1,5 @@
 [
   {
-    "id": "5",
-    "url": "https://github.com/Ammarah95/qademo-playwright-e2e/actions/runs/41946019653",
-    "branch": "main",
-    "commit": "2c87d5a",
-    "event": "schedule",
-    "total": 66,
-    "passed": 66,
-    "failed": 0,
-    "flaky": 0,
-    "skipped": 0,
-    "knownDefects": 2,
-    "durationMs": 80298,
-    "startTime": "2026-11-05T01:05:43.074Z",
-    "passRate": 100
-  },
-  {
     "id": "6",
     "url": "https://github.com/Ammarah95/qademo-playwright-e2e/actions/runs/42141814883",
     "branch": "main",
@@ -477,6 +461,22 @@
     "knownDefects": 2,
     "durationMs": 49801,
     "startTime": "2026-12-04T10:27:30.067Z",
+    "passRate": 100
+  },
+  {
+    "id": "35",
+    "url": "https://github.com/Ammarah95/qademo-playwright-e2e/actions/runs/47468984638",
+    "branch": "main",
+    "commit": "2c87d5a",
+    "event": "schedule",
+    "total": 66,
+    "passed": 66,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "knownDefects": 2,
+    "durationMs": 57431,
+    "startTime": "2026-12-05T02:41:47.542Z",
     "passRate": 100
   }
 ]
