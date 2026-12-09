@@ -1,6 +1,6 @@
 {
-  "id": "38",
-  "url": "https://github.com/Ammarah95/qademo-playwright-e2e/actions/runs/48006163026",
+  "id": "39",
+  "url": "https://github.com/Ammarah95/qademo-playwright-e2e/actions/runs/48233457628",
   "branch": "main",
   "commit": "2c87d5a",
   "event": "schedule",
@@ -10,7 +10,7 @@
   "flaky": 0,
   "skipped": 0,
   "knownDefects": 2,
-  "durationMs": 74917,
-  "startTime": "2026-12-08T06:55:32.129Z",
+  "durationMs": 64875,
+  "startTime": "2026-12-09T05:07:01.228Z",
   "passRate": 98.5
 }
